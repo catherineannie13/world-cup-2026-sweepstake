@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T19:31:42+00:00",
+"updated": "2026-12-18T23:02:35+00:00",
 "count": 104,
 "events": [
 {
@@ -4910,7 +4910,7 @@
 "intAwayScoreExtra": null,
 "intRound": "16",
 "intAwayScore": "2",
-"intSpectators": null,
+"intSpectators": "68239",
 "strOfficial": "",
 "strWeather": "",
 "dateEvent": "2026-07-07",
